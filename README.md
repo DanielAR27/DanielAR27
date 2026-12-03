@@ -2,12 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/DanielAR27">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Backend+Developer;AI+Systems+Engineer;Distributed+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Backend+Developer;Data+%26+AI+Systems+Engineer;Distributed+Systems" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  Building across microservices, distributed data systems, and generative AI pipelines.
+  Building across microservices, distributed data systems, cloud data pipelines, and generative AI.
 </p>
 
 <p align="center">
@@ -21,9 +21,10 @@
 
 Hi! I'm a final-semester Computer Science student at **Tecnológico de Costa Rica (TEC)**, where I also help out as a Teaching Assistant for core programming courses. 
 
-I'm all about backend development, distributed systems, and generative AI. I enjoy the challenge of figuring out how complex systems work under the hood and turning ideas into well-architected software.
+I'm all about backend development, distributed systems, data engineering, and generative AI. I enjoy the challenge of figuring out how complex systems work under the hood and turning ideas into well-architected software.
 
 -  **Backend & Architecture:** I love building robust services, applying clean code practices, and working with polyglot databases.
+-  **Data & Cloud:** I design end-to-end pipelines, from serverless ingestion on AWS to layered SQL transformations in Snowflake, with security enforced at the database level.
 -  **AI Enthusiast:** I spend a lot of time experimenting with open-source generative models (like Flux, Wan, and Stable Diffusion), optimizing ComfyUI environments, and managing cloud GPU infrastructure.
 -  **What's Next:** I'm currently looking for a graduation internship where I can tackle real-world engineering challenges and continue growing as a developer.
 
@@ -60,51 +61,31 @@ I'm all about backend development, distributed systems, and generative AI. I enj
       </a>
     </td>
     <td width="50%" valign="top" style="padding: 12px;">
-      <a href="https://github.com/DanielAR27/biskoto-ecommerce">
-        <img src="biskoto_banner.png" width="100%" style="border-radius:8px;"/>
+      <a href="https://github.com/DanielAR27/fuel-margin-pipeline">
+        <img src="fuel_margin_banner.png" width="100%" style="border-radius:8px;"/>
       </a>
       <br/><br/>
-      <strong>Biskoto E-commerce</strong>
-      &nbsp;<img src="https://img.shields.io/badge/Full%20Stack-orange?style=flat-square"/>
+      <strong>Fuel Margin Pipeline</strong>
+      &nbsp;<img src="https://img.shields.io/badge/Data%20Engineering-f59e0b?style=flat-square"/>
       <br/><br/>
       <p>
-        Complete e-commerce web app for a bakery. Features a shopping cart,
-        secure checkout flow, and an admin panel with role-based access control,
-        all backed by Supabase's real-time database.
+        End-to-end data pipeline combining real EIA fuel prices with 2.5M synthetic sales.
+        Serverless ingestion on AWS, layered SQL transformations in Snowflake, and a
+        read-only Gemini agent that answers margin questions in natural language,
+        secured at the database-role level.
       </p>
       <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
+        <img src="https://img.shields.io/badge/AWS%20Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white"/>
+        <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
       </p>
-      <a href="https://github.com/DanielAR27/biskoto-ecommerce">
+      <a href="https://github.com/DanielAR27/fuel-margin-pipeline">
         <img src="https://img.shields.io/badge/View%20Project-%23121212?style=for-the-badge&logo=github&logoColor=white"/>
       </a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top" style="padding: 12px;">
-      <a href="https://github.com/DanielAR27/java-chess-game">
-        <img src="java_chess_banner.png" width="100%" style="border-radius:8px;"/>
-      </a>
-      <br/><br/>
-      <strong>Java Chess Game</strong>
-      &nbsp;<img src="https://img.shields.io/badge/Desktop-22c55e?style=flat-square"/>
-      <br/><br/>
-      <p>
-        Full-featured desktop chess game with MVC architecture and design patterns
-        (Singleton/Factory). Supports all special chess rules, match saving, and
-        dynamic bilingual (EN/ES) UI.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Swing-007396?style=flat-square&logo=java&logoColor=white"/>
-        <img src="https://img.shields.io/badge/MVC-555555?style=flat-square"/>
-      </p>
-      <a href="https://github.com/DanielAR27/java-chess-game">
-        <img src="https://img.shields.io/badge/View%20Project-%23121212?style=for-the-badge&logo=github&logoColor=white"/>
-      </a>
-    </td>
     <td width="50%" valign="top" style="padding: 12px;">
       <a href="https://github.com/DanielAR27/distributed-ecommerce-platform">
         <img src="distributed_banner.png" width="100%" style="border-radius:8px;"/>
@@ -129,6 +110,28 @@ I'm all about backend development, distributed systems, and generative AI. I enj
         <img src="https://img.shields.io/badge/View%20Project-%23121212?style=for-the-badge&logo=github&logoColor=white"/>
       </a>
     </td>
+    <td width="50%" valign="top" style="padding: 12px;">
+      <a href="https://github.com/DanielAR27/biskoto-ecommerce">
+        <img src="biskoto_banner.png" width="100%" style="border-radius:8px;"/>
+      </a>
+      <br/><br/>
+      <strong>Biskoto E-commerce</strong>
+      &nbsp;<img src="https://img.shields.io/badge/Full%20Stack-orange?style=flat-square"/>
+      <br/><br/>
+      <p>
+        Complete e-commerce web app for a bakery. Features a shopping cart,
+        secure checkout flow, and an admin panel with role-based access control,
+        all backed by Supabase's real-time database.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+      </p>
+      <a href="https://github.com/DanielAR27/biskoto-ecommerce">
+        <img src="https://img.shields.io/badge/View%20Project-%23121212?style=for-the-badge&logo=github&logoColor=white"/>
+      </a>
+    </td>
   </tr>
 </table>
 
@@ -139,22 +142,19 @@ I'm all about backend development, distributed systems, and generative AI. I enj
   <tr>
     <td align="center" valign="top" width="25%" style="padding: 16px;">
       <img src="https://img.shields.io/badge/Languages-1a1a2e?style=for-the-badge" /><br/><br/>
-      <img src="https://skillicons.dev/icons?i=py,js,ts,cpp" /><br/>
-      <img src="https://skillicons.dev/icons?i=java,ruby,html,css" />
+      <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,java,ruby,html,css&perline=4" />
     </td>
     <td align="center" valign="top" width="25%" style="padding: 16px;">
       <img src="https://img.shields.io/badge/Frameworks-1a1a2e?style=for-the-badge" /><br/><br/>
-      <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi" /><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,tailwind,vite" />
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,nextjs,tailwind,vite&perline=4" />
     </td>
     <td align="center" valign="top" width="25%" style="padding: 16px;">
-      <img src="https://img.shields.io/badge/Databases-1a1a2e?style=for-the-badge" /><br/><br/>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+      <img src="https://img.shields.io/badge/Data-1a1a2e?style=for-the-badge" /><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,supabase&perline=3" />
     </td>
     <td align="center" valign="top" width="25%" style="padding: 16px;">
-      <img src="https://img.shields.io/badge/Tools-1a1a2e?style=for-the-badge" /><br/><br/>
-      <img src="https://skillicons.dev/icons?i=docker,githubactions,git,linux" /><br/>
-      <img src="https://skillicons.dev/icons?i=vscode,postman,googlecloud,bash" />
+      <img src="https://img.shields.io/badge/Cloud%20%26%20Tools-1a1a2e?style=for-the-badge" /><br/><br/>
+      <img src="https://skillicons.dev/icons?i=aws,gcp,docker,githubactions,git,linux,bash,vscode,postman&perline=3" />
     </td>
   </tr>
 </table>
