@@ -25,7 +25,7 @@ I'm all about backend development, distributed systems, data engineering, and ge
 
 -  **Backend & Architecture:** I love building robust services, applying clean code practices, and working with polyglot databases.
 -  **Data & Cloud:** I design end-to-end pipelines, from serverless ingestion on AWS to layered SQL transformations in Snowflake, with security enforced at the database level.
--  **AI Enthusiast:** I spend a lot of time experimenting with open-source generative models (like Flux, Wan, and Stable Diffusion), optimizing ComfyUI environments, and managing cloud GPU infrastructure.
+-  **AI Enthusiast:** I spend a lot of time experimenting with open-source generative models, optimizing ComfyUI environments, and managing cloud GPU infrastructure.
 -  **What's Next:** I'm currently looking for a graduation internship where I can tackle real-world engineering challenges and continue growing as a developer.
 
 <br/>
